@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "functions": {
+    "app/api/solve/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/solve_pareto/route.ts": {
+      "maxDuration": 60
+    }
+  },
+  "env": {
+    "SOLVER_MODE": "demo"
+  }
+}

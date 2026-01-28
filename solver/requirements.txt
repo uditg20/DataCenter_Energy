@@ -1,0 +1,15 @@
+# Core solver dependencies
+pulp>=2.7.0
+numpy>=1.24.0
+
+# Optional: Gurobi for production (requires license)
+# gurobipy>=10.0.0
+
+# CLI and utilities
+click>=8.1.0
+
+# Data handling
+pandas>=2.0.0
+
+# JSON schema validation
+jsonschema>=4.17.0
